@@ -36,7 +36,7 @@ Sí, pero elige algo cuyo alcance puedas calcular. Si puedes reproducir el probl
 
 En la página de tu fork en GitHub, elige **Sync fork → Update branch**. Luego haz pull del `main` actualizado en tu clon local antes de empezar una rama nueva.
 
-O, si has [configurado un remote `upstream`](05-first-pull-request.md#1-haz-fork-y-clona) para el repositorio original, ejecuta estos comandos con el árbol de trabajo limpio:
+O, si has [configurado un remote `upstream`](05-first-pull-request.md#1-haz-fork-y-clona-el-repositorio) para el repositorio original, ejecuta estos comandos con el árbol de trabajo limpio:
 
 ```bash
 git fetch upstream
@@ -108,7 +108,7 @@ git commit -m "tu mensaje de commit"
 git push --force-with-lease
 ```
 
-`git reset --soft` mantiene tus cambios en el área de staging, y `--force-with-lease` evita sobrescribir commits que no hayas traído. Sustituye `main` por la rama por defecto del repositorio si usa otro nombre. Si algo va mal, `git reset --hard backup-before-squash` devuelve la rama a su estado anterior; borra la copia con `git branch -D backup-before-squash` una vez que el PR se fusione. Consulta el [capítulo 8](08-reviews.md#cuando-recibes-solicitudes-de-cambios) (en inglés).
+`git reset --soft` mantiene tus cambios en el área de staging, y `--force-with-lease` evita sobrescribir commits que no hayas traído. Sustituye `main` por la rama por defecto del repositorio si usa otro nombre. Si algo va mal, `git reset --hard backup-before-squash` devuelve la rama a su estado anterior; borra la copia con `git branch -D backup-before-squash` una vez que el PR se fusione. Consulta el [capítulo 8](08-reviews.md#cuando-recibes-solicitudes-de-cambios).
 
 <a id="my-pr-has-merge-conflicts"></a>
 ### Mi PR tiene conflictos de merge.
