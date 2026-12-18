@@ -64,4 +64,4 @@ is:issue is:open no:assignee -linked:pr label:"good first issue" language:python
 - [ ] Я відтворив(ла) проблему або точно знаю, де має бути зміна.
 - [ ] Maintainer-и не обговорюють підхід зараз.
 
-Далі: [Ваш перший pull request, крок за кроком](../05-first-pull-request.md)
+Далі: [Ваш перший pull request, крок за кроком](05-first-pull-request.md)
